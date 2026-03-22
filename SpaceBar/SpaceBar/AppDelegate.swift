@@ -19,7 +19,6 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     
     func applicationDidFinishLaunching(_ aNotification: Notification) {
 
-//        let model = Model()
         contentView = ContentView(model: self.model)
 
         let popover = NSPopover()

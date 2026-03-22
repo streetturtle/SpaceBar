@@ -10,9 +10,6 @@ import SkeletonUI
 
 struct IssuesView: View {
     @ObservedObject var model: Model
-
-//    @Binding var selectedStatusId: String
-//    @Binding var selectedType: String
     @State private var hoveringOver = false
     
     var body: some View {
@@ -130,4 +127,3 @@ struct IssuesView: View {
 //        IssuesView(model: model, selectedStatus: .constant("asd"))
 //    }
 //}
-
